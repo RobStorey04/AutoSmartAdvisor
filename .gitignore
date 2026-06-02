@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Visual Studio Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# pytest
+.pytest_cache/
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# MacOS
+.DS_Store
+
+# Logs
+*.log
+
+# Variables de entorno
+.env
+
+# Archivos temporales
+*.tmp
+
+# Cobertura
+.coverage
+htmlcov/
+
+# Distribuciones
+build/
+dist/
+
+# Modelos generados
+*.pkl
+*.joblib
+
+# TensorFlow / Keras
+*.h5
+*.keras
+
+# Logs del servidor
+server_err.txt
+server_out.txt
